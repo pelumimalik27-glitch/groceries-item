@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Grocery List</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+    <section>
+        <h4>Search and Select Grocery items</h4>
+       <div class="grocery">
+         <label for="items">Grocery item</label>
+        <input type="text" id="items" placeholder="Enter Grocery item">
+        <input type="number" id="price" placeholder="Enter Amount">
+        <button id="addbtn">Add item</button>
+       </div>
+       
+     <div>
+         <h4> Groceries list</h4>
+      <ul id="resultList"></ul>
+     </div>
+       <div>
+        
+        <button id="totalbtn">total Amount</button>
+        <div id="selectedItem"></div>
+       </div>
+    </section>
+    <script src="./script.js"></script>
+    
+</body>
+</html>
